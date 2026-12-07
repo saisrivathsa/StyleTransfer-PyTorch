@@ -11,7 +11,7 @@ cytoolz==1.0.1
 dask==2024.5.2
 decorator==4.3.0
 executing==2.2.0
-filelock==3.13.1
+filelock==4.3.0
 fonttools==4.58.4
 fsspec==2025.5.1
 idna==3.7
